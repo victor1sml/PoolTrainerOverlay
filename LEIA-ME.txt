@@ -1,0 +1,19 @@
+POOL TRAINER OVERLAY — PROJETO ANDROID
+
+Este projeto cria um painel flutuante manual sobre outros aplicativos:
+- janela arrastável
+- linha tracejada ajustável por ângulo e comprimento
+- mostrar/ocultar linha
+- fechar painel
+
+Não lê a memória do 8 Ball Pool, não detecta bolas, não calcula trajetórias automaticamente e não executa tacadas.
+
+COMO GERAR O APK
+1. Abra este projeto no Android Studio em um computador.
+2. Aguarde a sincronização do Gradle.
+3. Use Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. Instale o APK gerado no Android.
+5. Abra Pool Trainer Overlay, toque em ATIVAR PAINEL FLUTUANTE e permita "Sobrepor a outros apps".
+6. Abra o 8 Ball Pool. Para encerrar, volte ao app e toque em DESATIVAR PAINEL.
+
+Requer Android 6.0 ou superior. O projeto usa Android Gradle Plugin 8.6.1 e compileSdk 35.
